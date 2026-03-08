@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro GameJam</title>
+
+<link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🎮 Registro GameJam</h2>
+
+<form id="formGamejam">
+
+<label for="nombre">Nombre del jugador</label>
+<input type="text" id="nombre" required>
+
+<label for="fecha">Fecha de nacimiento</label>
+<input type="date" id="fecha" required>
+
+<label for="hobbies">Hobbies</label>
+<input type="text" id="hobbies" required>
+
+<label for="pago">¿Pagó la matrícula?</label>
+<select id="pago">
+<option value="no">No</option>
+<option value="si">Sí</option>
+</select>
+
+<button type="button" onclick="verificarPago()">Enviar</button>
+
+</form>
+
+<p id="mensaje"></p>
+
+</div>
+
+<script src="funcionalidades.js"></script>
+
+</body>
+</html>
